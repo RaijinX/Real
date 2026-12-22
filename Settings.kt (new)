@@ -1,0 +1,15 @@
+package com.example.knifebot
+
+object Settings {
+    var cooldownMs = 600      // wait after a tap while the knife flies
+    var frameMs = 30          // how often to check the screen
+    var centerX = 540         // target center, in screen pixels
+    var centerY = 800
+    var radius = 300          // ring around the target, where stuck knives show
+    var brightness = 200      // pixel brightness that counts as a knife
+    var knifeIsDark = false   // flip if knives are darker than the background
+    var gapDeg = 25           // safety gap, degrees each side of the landing spot
+    var lookaheadDeg = 0      // shifts the check to where the target will be
+    var tapX = 540f           // where the throw tap goes
+    var tapY = 2000f
+}
