@@ -1,0 +1,3 @@
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+<service android:name=".OverlayService" android:exported="false"
+    android:foregroundServiceType="mediaProjection"/>
